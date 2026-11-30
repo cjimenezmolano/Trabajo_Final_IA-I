@@ -1,18 +1,15 @@
-# Python
 __pycache__/
 *.py[cod]
 .venv/
 venv/
 .ipynb_checkpoints/
-
-# LaTeX
-paper/*.aux
-paper/*.log
-paper/*.out
-paper/*.bbl
-paper/*.blg
-paper/*.synctex.gz
-
-# Sistema
 .DS_Store
 Thumbs.db
+
+# Copias de las versiones originales (solo locales)
+_originales/
+
+# CSV procesado (99 MB): se versiona la versión .parquet
+outputs/processed/*.csv
+# Modelos guardados por los notebooks: los que usa la app están en tokyo-app/outputs/models/
+outputs/models/

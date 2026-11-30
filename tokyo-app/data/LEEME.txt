@@ -1,0 +1,1 @@
+Coloca aqui tu dataset limpio del TP1: tokyo_tp1_procesado.csv

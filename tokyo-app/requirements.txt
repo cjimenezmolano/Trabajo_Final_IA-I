@@ -1,0 +1,9 @@
+# Versiones fijadas: los .joblib se serializaron con estas versiones de scikit-learn/xgboost.
+streamlit>=1.40,<2
+scikit-learn==1.9.0
+xgboost==3.3.0
+pandas==3.0.3
+numpy==2.5.1
+matplotlib>=3.8
+joblib>=1.4
+pyarrow>=15  # solo para entrenar_modelos.py (lee el .parquet)

@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+.venv/
+env/
+# El dataset procesado (84 MB) no se sube: la app solo necesita los .joblib de outputs/models/.
+data/*.csv
+data/*.parquet
+!data/LEEME.txt
+# Log de predicciones generado en uso
+logs/
+
+# Configuración local del editor
+.claude/

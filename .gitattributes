@@ -1,0 +1,4 @@
+*.xls binary
+*.ipynb -text
+*.joblib binary
+*.parquet binary
