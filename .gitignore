@@ -13,3 +13,6 @@ _originales/
 outputs/processed/*.csv
 # Modelos guardados por los notebooks: los que usa la app están en tokyo-app/outputs/models/
 outputs/models/
+
+# Documentos internos del grupo (no se suben)
+REVISION_Y_CAMBIOS.md

@@ -21,7 +21,6 @@ despliegue de ambos modelos en una aplicación web.
 | `Tokyo_20053_20253_en.csv.xls` | Dataset crudo del MLIT (CSV en Windows-1252) |
 | `outputs/processed/tokyo_tp1_procesado.parquet` | Dataset limpio generado por el TP1 |
 | `capturas_app/` | Capturas de la aplicación |
-| `REVISION_Y_CAMBIOS.md` | Revisión del proyecto contra las consignas y resultados actualizados |
 
 ## Resultados principales
 
