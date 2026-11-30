@@ -7,7 +7,7 @@ Proyecto completo sobre el registro público de transacciones inmobiliarias del 
 Tokio, 2005–2025): análisis exploratorio, regresión del precio, clasificación de la estructura del edificio y
 despliegue de ambos modelos en una aplicación web.
 
-- **App pública:** `<COMPLETAR: https://....streamlit.app>`
+- **App pública:** (https://trabajofinalia-i-tbqsjpo3dww4fotc6kv3kl.streamlit.app/)
 
 ## Contenido
 
