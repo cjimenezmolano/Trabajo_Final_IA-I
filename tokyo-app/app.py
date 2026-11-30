@@ -275,7 +275,7 @@ with tab_e:
                               "Probabilidad": proba * 100,
                               "Frecuencia en el mercado": [CLF["distribucion"][c] * 100 for c in clases]}) \
             .sort_values("Probabilidad", ascending=False)
-        st.dataframe(tabla, hide_index=True, use_container_width=True,
+        st.dataframe(tabla, hide_index=True, width="stretch",
                      column_config={"Probabilidad": st.column_config.ProgressColumn(format="%.0f%%", min_value=0,
                                                                                     max_value=100),
                                     "Frecuencia en el mercado": st.column_config.NumberColumn(format="%.1f%%")})
@@ -313,7 +313,7 @@ with tab_lote:
                 out = lote.copy()
                 out["precio_estimado_yen"] = np.expm1(predecir_precio(lote)).round(-3)
                 st.write(f"{len(out)} estimaciones.")
-                st.dataframe(out.head(50), use_container_width=True)
+                st.dataframe(out.head(50), width="stretch")
                 st.download_button("Descargar resultados", out.to_csv(index=False).encode("utf-8"),
                                    "estimaciones_tokyo.csv", "text/csv")
         except Exception as e:   # noqa: BLE001 — se informa sin romper la app
@@ -329,7 +329,7 @@ with tab_info:
         f"**Estructura.** {CLF['modelo']}, comparado con Regresión Logística, Árbol de Decisión, Naive Bayes y "
         f"Random Forest. F1 macro {mc['F1_macro']:.3f}.")
     st.dataframe(pd.DataFrame({"Precisión": mc["precision"], "Recall": mc["recall"], "F1": mc["f1"]})
-                 .rename(index=NOMBRES_ESTRUCTURA).round(2), use_container_width=True)
+                 .rename(index=NOMBRES_ESTRUCTURA).round(2), width="stretch")
     st.markdown(
         "**Limitaciones**\n\n"
         "- Es una estimación orientativa basada en precios históricos autoreportados; no reemplaza una tasación.\n"
