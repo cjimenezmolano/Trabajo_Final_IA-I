@@ -2,3 +2,7 @@
 *.ipynb -text
 *.joblib binary
 *.parquet binary
+*.docx binary
+*.pdf binary
+*.png binary
+*.jpg binary

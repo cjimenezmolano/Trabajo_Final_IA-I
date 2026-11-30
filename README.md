@@ -17,7 +17,7 @@ despliegue de ambos modelos en una aplicación web.
 | `TP2_Regresion_Tokyo.ipynb` | TP2 — Regresión del precio (Lineal, Random Forest, XGBoost) |
 | `TP3_Clasificacion_Tokyo.ipynb` | TP3 — Clasificación de la estructura, ensambles y clustering |
 | `tokyo-app/` | TP4 — Aplicación Streamlit, modelos serializados y script de entrenamiento ([README](tokyo-app/README.md)) |
-| `TP4_Prediccion_Precios_Clasificacion_Tokio (1).pdf` | Artículo científico |
+| `TP4_Paper_Tokio.pdf` / `.docx` | Artículo científico (PDF y Word) |
 | `Tokyo_20053_20253_en.csv.xls` | Dataset crudo del MLIT (CSV en Windows-1252) |
 | `outputs/processed/tokyo_tp1_procesado.parquet` | Dataset limpio generado por el TP1 |
 | `capturas_app/` | Capturas de la aplicación |
