@@ -3,8 +3,8 @@
 Aplicación web del proyecto integrador de **Inteligencia Artificial y Aprendizaje Automático I**
 (UCA · Lic. en Ciencia de Datos · 2026). Grupo: Franco Bournissent, Camilo Jiménez, Manuel Lafosse.
 
-- **App pública:** `<COMPLETAR: https://....streamlit.app>`
-- **Repositorio:** `<COMPLETAR: https://github.com/...>`
+- **App pública:** https://trabajofinalia-i-tbqsjpo3dww4fotc6kv3kl.streamlit.app/
+- **Repositorio:** https://github.com/cjimenezmolano/Trabajo_Final_IA-I
 
 Despliega los dos modelos entrenados sobre el registro de transacciones inmobiliarias del **MLIT
 (Prefectura de Tokio, 2005–2025, 343.957 operaciones)**:
